@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>清透账本隐私政策</title>
+  <style>
+    :root { color-scheme: light; --ink:#17211d; --muted:#68736d; --line:#e1ded5; --jade:#176b57; --paper:#f7f4ec; --surface:#fffdf7; }
+    * { box-sizing: border-box; }
+    body { margin:0; color:var(--ink); background:linear-gradient(145deg,#f7f4ec,#e7ebe6); font-family:"Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif; line-height:1.75; }
+    main { width:min(880px, calc(100% - 32px)); margin:32px auto; padding:34px; border:1px solid var(--line); border-radius:28px; background:rgba(255,253,247,.92); box-shadow:0 24px 70px rgba(38,49,42,.12); }
+    h1 { margin:0 0 18px; font-size:30px; line-height:1.25; letter-spacing:-.03em; }
+    h2 { margin:30px 0 10px; padding-top:18px; border-top:1px solid var(--line); color:var(--jade); font-size:19px; }
+    p { margin:10px 0; }
+    ul { margin:10px 0 14px; padding-left:22px; }
+    li { margin:7px 0; }
+    code { padding:2px 6px; border-radius:6px; background:#edf3ef; color:var(--jade); }
+    .meta { margin-bottom:22px; color:var(--muted); font-size:13px; }
+    footer { margin-top:34px; color:var(--muted); font-size:13px; }
+    @media (max-width: 560px) { main { width:100%; min-height:100vh; margin:0; padding:24px 18px; border:0; border-radius:0; } h1 { font-size:25px; } }
+  </style>
+</head>
+<body>
+  <main>
+<h1>清透账本隐私政策</h1>
+<p>更新日期：2026-07-02</p>
+<p>生效日期：2026-07-02</p>
+<p>清透账本重视用户隐私。本政策说明本应用如何处理你的信息、使用权限和第三方服务。</p>
+<h2>1. 我们收集和处理哪些数据</h2>
+<p>清透账本是本地记账工具。应用可能处理以下数据：</p>
+<ul>
+<li>账本记录：收入、支出、金额、分类、场景、关系对象、必要程度、日期、备注等。</li>
+<li>预算设置：月度预算、游戏预算等。</li>
+<li>AI 设置：用户自行填写的 DeepSeek API Key、模型名称、接口地址。</li>
+<li>本地备份文件：用户主动导出或导入的 JSON、CSV 文件。</li>
+<li>应用外观设置：主题、显示密度等偏好设置。</li>
+</ul>
+<p>上述账本记录、预算、外观设置和 AI 设置默认仅保存在当前设备本地，不上传到我们的服务器。</p>
+<h2>2. 数据存储位置和留存时间</h2>
+<p>账本记录、预算设置、AI 设置等数据保存在当前设备的本地存储中。只要你不主动删除、不卸载应用、不清除应用数据，这些数据会一直保留在本机。</p>
+<p>以下情况可能导致本地数据被删除：</p>
+<ul>
+<li>你在应用内删除单笔账目。</li>
+<li>你在应用内按周、月、季度、年清空账目。</li>
+<li>你通过系统设置清除应用数据。</li>
+<li>你卸载应用。</li>
+<li>系统或清理工具清除了 WebView/应用本地存储。</li>
+</ul>
+<p>建议你定期使用应用内“导出备份”功能保存 JSON 备份文件。</p>
+<h2>3. 用户如何删除数据</h2>
+<p>你可以通过以下方式删除数据：</p>
+<ul>
+<li>在流水页面删除单笔账目。</li>
+<li>在分析页面按周、月、季度、年清空对应时间范围内的账目。</li>
+<li>在 AI 设置中清除 DeepSeek API Key。</li>
+<li>在系统设置中清除应用数据或卸载应用。</li>
+</ul>
+<p>删除后如无备份，数据可能无法恢复。</p>
+<h2>4. 权限使用说明</h2>
+<p>清透账本可能使用以下权限或系统能力：</p>
+<ul>
+<li>网络访问权限：用于连接用户自行配置的 DeepSeek API，或连接用户配置的电脑/服务器中转识别服务。未配置 AI 服务时，应用可使用本地规则识别。</li>
+<li>文件选择能力：用于用户主动选择本地 JSON 备份文件并导入恢复账本。</li>
+<li>文件下载/保存能力：用于用户主动导出 CSV 流水或 JSON 备份文件。</li>
+</ul>
+<p>应用不会在后台自动读取你的通讯录、短信、相册、定位、麦克风、摄像头等敏感信息。</p>
+<h2>5. DeepSeek API 和第三方服务说明</h2>
+<p>如果你填写 DeepSeek API Key 并启用 AI 识别，应用会把你输入的记账短句发送到你配置的 DeepSeek 接口，用于识别金额、收支类型、分类、场景、关系对象和必要程度。</p>
+<p>如果你未填写 DeepSeek API Key，应用会使用本地规则识别，不会调用 DeepSeek。</p>
+<p>DeepSeek 服务由第三方提供。使用 DeepSeek 时，相关数据处理规则还应参考 DeepSeek 的服务条款和隐私政策。</p>
+<h2>6. 第三方 SDK 说明</h2>
+<p>当前版本未集成广告 SDK、埋点统计 SDK、支付 SDK、推送 SDK、地图 SDK、社交分享 SDK或第三方登录 SDK。</p>
+<p>当前版本使用 Capacitor/Android WebView 技术将本地 Web 应用打包为手机应用。该技术用于应用运行容器，不用于广告投放、用户画像或商业化追踪。</p>
+<p>如后续版本新增统计、支付、广告、推送或其他第三方 SDK，我们会在隐私政策中补充 SDK 名称、使用目的、收集数据类型和第三方隐私政策链接。</p>
+<h2>7. 数据共享和对外提供</h2>
+<p>除非你主动配置并使用 DeepSeek 等第三方 AI 接口，清透账本不会主动向第三方共享你的账本记录。</p>
+<p>我们不会出售你的个人信息，不会将你的账本记录用于广告画像。</p>
+<h2>8. 数据安全</h2>
+<p>应用尽量减少数据处理范围，账本记录默认保存在本机。请你妥善保管设备、系统锁屏密码、备份文件和 DeepSeek API Key。</p>
+<p>如果你将备份文件发送给他人或上传到第三方云盘，由此产生的数据泄露风险由你自行承担。</p>
+<h2>9. 未成年人使用</h2>
+<p>本应用主要面向具备独立财务记录能力的用户。未成年人应在监护人指导下使用。</p>
+<h2>10. 联系方式</h2>
+<p>如需反馈隐私相关问题，请通过应用市场页面提供的联系方式联系开发者。</p>
+<h2>11. 政策更新</h2>
+<p>如应用功能、权限使用或第三方 SDK 情况发生变化，本政策会同步更新。</p>
+    <footer>本页面为清透账本应用市场审核与用户查阅页面，请通过浏览器直接访问。</footer>
+  </main>
+</body>
+</html>
